@@ -1,15 +1,15 @@
----
+---shopper.com
 layout: default
 ---
-
+mayor ordenes mejor pagadas 
 # Contributing to Open Source Guides
-
+radar de ordene 
 Thanks for checking out the Open Source Guides! We're excited to hear and learn from you. Your experiences will benefit others who read and use these guides.
-
+optimizar odenws 
 We've put together the following guidelines to help you figure out where you can best be helpful.
 
 ## Table of Contents
-
+ordenes tiempo real 
 0. [Types of contributions we're looking for](#types-of-contributions-were-looking-for)
 0. [Ground rules & expectations](#ground-rules--expectations)
 0. [How to contribute](#how-to-contribute)
@@ -18,7 +18,7 @@ We've put together the following guidelines to help you figure out where you can
 0. [Community](#community)
 
 ## Types of contributions we're looking for
-
+shopper.com
 There are many ways you can directly contribute to the guides (in descending order of need):
 
 * Fix editorial inconsistencies or inaccuracies
@@ -73,8 +73,7 @@ chmod +x script/server
 ./script/server
 ```
 
-…and open <http://localhost:4000> in your web browser.
-
+…and open <http://localhost:4000> in your web brow
 ## Community
 
 Discussions about the Open Source Guides take place on this repository's [Pull Requests](https://github.com/github/opensource.guide/pulls) section. Anybody is welcome to join these conversations.
